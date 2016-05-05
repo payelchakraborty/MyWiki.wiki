@@ -3,7 +3,7 @@
 Power BI is an amazing business analytics service that enables anyone to visualize and analyze data. Watch our video tour to learn about what Power BI can do for you.
 
 ## Non-technical pre-requisites
-* General checklist
+* [General checklist](https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-pre-requisites/)
 * [Get pre-approval](https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-azure-certification/) 
 * [Register your Developer Center account](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Dev Center registration)
 
