@@ -2,11 +2,6 @@
 
 Power BI is an amazing business analytics service that enables anyone to visualize and analyze data. Watch our video tour to learn about what Power BI can do for you.
 
-## Non-technical pre-requisites
-* [General checklist](https://github.com/payelchakraborty/MyWiki/wiki/General-checklist)
-* [Get pre-approval](https://github.com/payelchakraborty/MyWiki/wiki/Get-pre-approval) 
-* [Register your Developer Center account](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Dev Center registration)
-
 ## Offer setup guide
 * Technical Pre-requisites
 * Create your offer
