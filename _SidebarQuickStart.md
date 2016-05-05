@@ -9,7 +9,7 @@
 
 ## Post production guide
 * [Get  Azure support](https://github.com/payelchakraborty/MyWiki/wiki/Get-Azure-Support)
-* [Seller insights reporting](https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-report-seller-insights/)
+* [Seller insights reporting](https://github.com/payelchakraborty/MyWiki/wiki/Seller-insight-reporting)
 * [Payout reporting](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Payout Reporting)
 
 ## [FAQs](https://github.com/payelchakraborty/MyRepoForWiki/wiki/FAQs)
