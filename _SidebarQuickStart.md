@@ -7,8 +7,6 @@
 
 ## Offer set-up guide
 * [PowerBI](https://github.com/payelchakraborty/MyRepoForWiki/wiki/PowerBI)
-* WebApps
-* PowerApps
 
 ## Post production guide
 * [Get  Azure support](https://github.com/payelchakraborty/MyWiki/wiki/Get-Azure-Support)
