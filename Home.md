@@ -6,5 +6,5 @@ The first thing you would want to do as a publisher is to define what kind of so
 
 Types of solutions:
 
-<li>PowerBI</li>
+<li>[PowerBI]</li><a href="https://portal.azure.com/#create/datastax.datastax-enterprise-clusterbyol-non-production">
 <li>Web apps</li>
