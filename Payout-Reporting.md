@@ -21,6 +21,7 @@ The Reserved amount indicates any payments that are accruing outside of the upco
 <img src="images/PayoutSummary-UpcomingOrMostRecentPaymentLinksSingleStatementLink.png"/>
 * Use the Proceeds Breakdown filter at the bottom of the individual statement to view multiple apps/products if they exist.<br\>
 <img src="images/PayoutSummary-PaymentStatements-SingleStatement-FilterControl.png"/><br\>
+
 ## View your payout reports in Publishing Portal
 The payout report for each quarter records all transactions that occurred within that quarter.
 1. Navigate to the publishing portal at https://publish.windowsazure.com.
@@ -37,7 +38,9 @@ The payout report for each quarter records all transactions that occurred within
 * Ledger entries show individual transactions.
 
 ## Payout questions
-If you have a question related to your payouts, contact our support team.
+If you have a question related to your payouts, contact our support team.<br\>
+
+<img src="images/payoutquestions.png"/>
 * Navigate to the support pages.
 * Select Payouts.
 * Select Payout related inquiries.
