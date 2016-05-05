@@ -31,6 +31,12 @@ The Microsoft Developer Center is used to register the company information once.
 
 > [AZURE.IMPORTANT] You must complete the following Developer profile components in order to progress through the various phases of offer creation and deployment.
 
+| Developer profile | To start draft | Staging | Publish free| Publish commercial |
+|----|----|----|----|----|
+|Company registration | Must have | Must have | Must have | Must have |
+|Tax profile ID | Optional | Optional | Optional | Must have |
+|Bank account | Optional | Optional | Optional | Must have |
+
 ### Register your company account
 1. Open a new  Internet Explorer InPrivate or Chrome Incognito browsing session to ensure that you’re not signed in to a personal account.
 2. Go to [http://dev.windows.com/registration?accountprogram=azure](http://dev.windows.com/registration?accountprogram=azure).
