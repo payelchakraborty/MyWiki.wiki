@@ -19,4 +19,4 @@ Power BI is an amazing business analytics service that enables anyone to visuali
 ## Post production guide
 * Get  Azure technical support 
 * Seller insights reporting
-* Payout reporting
+* [Payout reporting](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Payout Reporting)
