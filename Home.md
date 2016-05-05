@@ -6,5 +6,5 @@ The first thing you would want to do as a publisher is to define what kind of so
 
 Types of solutions:
 
-<li>[PowerBI]<a href="https://github.com/payelchakraborty/MyRepoForWiki/wiki/PowerBI"></li>
+<li>[PowerBI][a href="https://github.com/payelchakraborty/MyRepoForWiki/wiki/PowerBI.md"]</li>
 <li>Web apps</li>
