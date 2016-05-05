@@ -1,8 +1,8 @@
 # Create a Microsoft Developer account
-This article walks you through the necessary account creation and registration process to become an approved Microsoft Developer for the Azure Marketplace.
+This article walks you through the necessary account creation and registration process to become an approved Microsoft Developer for the Marketplace.
 
 ## 1. Create a Microsoft account
-> [AZURE.WARNING] To start the publishing process, you will need to create a Microsoft account. This account will be used to register for and to sign in to both the **Microsoft Developer Center** and **Azure Publishing Portal**. You should have only one Microsoft account for your Azure Marketplace offerings. It should not be specific to services or offers.
+> [AZURE.WARNING] To start the publishing process, you will need to create a Microsoft account. This account will be used to register for and to sign in to both the **Microsoft Developer Center** and **Azure Publishing Portal**. You should have only one Microsoft account for your Marketplace offerings. It should not be specific to services or offers.
 
 The address that forms the user name should be on your domain and controlled by your IT team (such as publishing@example.com). Payment, tax information, and reporting will be routed through this account.
 
