@@ -1,1 +1,1 @@
-MySideBar
+<b> MySideBar </b>
