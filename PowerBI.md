@@ -2,6 +2,7 @@
 
 Power BI is an amazing business analytics service that enables anyone to visualize and analyze data. Watch our video tour to learn about what Power BI can do for you.
 
+Before proceeding with the offer setup ensure that you have met the Non
 ## Offer setup guide
 * Technical Pre-requisites
 * Create your offer
