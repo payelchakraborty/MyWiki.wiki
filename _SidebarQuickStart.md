@@ -1,18 +1,18 @@
-Introduction
+## Introduction
 
-### Non-technical pre-requisites
+## Non-technical pre-requisites
 * General checklist
 * Get pre-approval 
 * Register your Developer Center account
 
-### Offer setup guide
+## Offer setup guide
 * Technical Pre-requisites
 * Create your offer
 * Set up pricing for your offer
 * Enter the marketing content
 * Deploy your offer
 
-### Post production guide
+## Post production guide
 * Get  Azure technical support 
 * Seller insights reporting
 * Payout reporting
