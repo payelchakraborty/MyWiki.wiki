@@ -41,7 +41,9 @@ The Microsoft Developer Center is used to register the company information once.
 1. Open a new  Internet Explorer InPrivate or Chrome Incognito browsing session to ensure that you’re not signed in to a personal account.
 2. Go to [http://dev.windows.com/registration?accountprogram=azure](http://dev.windows.com/registration?accountprogram=azure).
 3. Sign in with your company registration Microsoft account (e.g., marketplace@example.com).
+<img src="images/dev-center-login.jpg"/>
 4. Complete the "Help us protect your account" wizard, which will verify your identity via phone number or email address.
+<img src="images/dev-center-verify.jpg"/>
 5. In the "Registration-Account Info" section, select your **Account country/region** from the dropdown menu.
 
     > [AZURE.WARNING] **"Sell-from" Countries:** In order to sell your services on the Azure Marketplace, your registered entity needs to be from one of the approved “sell-from” countries above. This restriction is for payout and taxation reasons. We are actively looking to expand this list of countries in the near future, so stay tuned. For more information, see the  [Marketplace participation policies](http://go.microsoft.com/fwlink/?LinkID=526833).
