@@ -29,7 +29,7 @@ To add a user as a co-admin follow the below steps:
 
 5) What are the allowed HTML tags in the Publishing portal for marketing content?
 
-Allowed Tags: <h1>, <h2>, <h3>, <h4>, <h5>, <p>, <ol>, <ul>, <li>, <a[target|href]>, <strong>, <em>, <b>, <i>
+Allowed Tags: h1, h2, h3, h4, h5, p, ol, ul, li, a[target|href], strong, em, b, i
 
 6) Where can I find the “Publisher Agreement” Link?
 
