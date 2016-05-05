@@ -1,4 +1,4 @@
-<b> How to publish an offer in the Azure Marketplace?</b>
+### <b> How to publish an offer in the Azure Marketplace?</b>
 
 This article is provided to help a developer create and deploy a solution to the Azure Marketplace for other Azure customers and partners to purchase and utilize.
 
