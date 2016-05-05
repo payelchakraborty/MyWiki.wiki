@@ -7,22 +7,25 @@ Reports are available 45 days after the close of the quarter and are calculated 
 
 ## Access payout reports in Dev Center
 1. Navigate to Dev Center at https://dev.windows.com/en-us.
-2. Click Dashboard
-3. Click Payout Summary
-
+2. Click Dashboard<br\>
+<img src="images/LandingPage-DashboardHighlight.png"/>
+3. Click Payout Summary<br\>
+<img src="images/Dashboard-PayoutSummary.png"/>
 ## View your payout reports in Dev Center
 * The payout report for each quarter records all transactions that occurred within that quarter.
 The Reserved amount indicates any payments that are accruing outside of the upcoming payment cycle (e.g. this amount will move to upcoming payment the following month). This amount will typically be $0 (unless a customer pays well in advance).
 * Click on the Upcoming payment or Most recent payment View details links to see a note about those payouts.
 * Click on Payment Statements to view the details under proceeds by app/product.
-* Click on the View link to see individual statements.
-* Use the Proceeds Breakdown filter at the bottom of the individual statement to view multiple apps/products if they exist.
-
+* Click on the View link to see individual statements.<br\>
+<img src="images/PayoutSummary-UpcomingOrMostRecentPaymentLinksSingleStatementLink.png"/>
+* Use the Proceeds Breakdown filter at the bottom of the individual statement to view multiple apps/products if they exist.<br\>
+<img src="images/PayoutSummary-PaymentStatements-SingleStatement-FilterControl.png"/><br\>
 ## View your payout reports in Publishing Portal
 The payout report for each quarter records all transactions that occurred within that quarter.
 1. Navigate to the publishing portal at https://publish.windowsazure.com.
 2. From the Publishers section, click Payout Reports.
-3. Click the drop-down to display all available quarterly payout reports.
+3. Click the drop-down to display all available quarterly payout reports.<br\>
+<img src="images/accessingpayoutreport.png"/>
 
 ## Read your payout reports
 
