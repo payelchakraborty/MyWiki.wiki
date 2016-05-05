@@ -10,7 +10,8 @@ Reports are available 45 days after the close of the quarter and are calculated 
 2. Click Dashboard<br\>
 <img src="images/LandingPage-DashboardHighlight.png"/>
 3. Click Payout Summary<br\>
-<img src="images/Dashboard-PayoutSummary.png"/>
+<img src="images/Dashboard-PayoutSummary.png"/><br\>
+
 ## View your payout reports in Dev Center
 * The payout report for each quarter records all transactions that occurred within that quarter.
 The Reserved amount indicates any payments that are accruing outside of the upcoming payment cycle (e.g. this amount will move to upcoming payment the following month). This amount will typically be $0 (unless a customer pays well in advance).
