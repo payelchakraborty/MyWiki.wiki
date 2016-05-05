@@ -1,8 +1,17 @@
 1) What are the different portal involved during marketplace publishing?
 
 
-||Virtual machine image |Developer service | Data service | Solution template |
+|Portal|Description |URL| Identity/Account |
 |----|----|----|----|----|
+|Dev Center Portal |Creating a Dev Center account is a one-time task. The partner should check to make sure the company does not already have a Seller Dashboard account before attempting to create one. During the process, we collect the partner's bank account information, tax information, and company address information. For more information please visit the link below:
+https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-accounts-creation-registration/|https://dev.windows.com/en-us/registration?accountProgram=Azure| Ideally a Distribution List or a Security Group 
+[e.g. azurepublishing@partnercompany.com] 
+ 
+This Distribution List or a Security Group MUST be registered as a Microsoft Account. 
+ 
+[Note - We recommend using a Distribution List or a Security Group as it removes the dependency on any individual] |
+|Portal|Description |URL| Identity/Account |
+|Portal|Description |URL| Identity/Account |
 * Dev Center: https://dev.windows.com/en-us/registration?accountProgram=Azure 
 * Publishing Portal: https://publish.windowsazure.com/
 * Azure Portal: https://portal.azure.com
