@@ -7,7 +7,7 @@ Power BI is an amazing business analytics service that enables anyone to visuali
 ## Non-technical pre-requisites
 * General checklist
 * Get pre-approval 
-* Register your Developer Center account
+* [Register your Developer Center account](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Dev Center registration)
 
 ## Offer setup guide
 * Technical Pre-requisites
