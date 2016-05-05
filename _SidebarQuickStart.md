@@ -5,7 +5,7 @@
 * [Get pre-approval](https://github.com/payelchakraborty/MyWiki/wiki/Get-pre-approval) 
 * [Register your Developer Center account](https://github.com/payelchakraborty/MyRepoForWiki/wiki/Dev Center registration)
 
-## Products
+## Offer set-up guide
 * [PowerBI](https://github.com/payelchakraborty/MyRepoForWiki/wiki/PowerBI)
 * WebApps
 * PowerApps
