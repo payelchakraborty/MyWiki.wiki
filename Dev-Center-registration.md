@@ -40,9 +40,9 @@ The Microsoft Developer Center is used to register the company information once.
 ### Register your company account
 1. Open a new  Internet Explorer InPrivate or Chrome Incognito browsing session to ensure that you’re not signed in to a personal account.
 2. Go to [http://dev.windows.com/registration?accountprogram=azure](http://dev.windows.com/registration?accountprogram=azure).
-3. Sign in with your company registration Microsoft account (e.g., marketplace@example.com).
+3. Sign in with your company registration Microsoft account (e.g., marketplace@example.com).<br\>
 <img src="images/dev-center-login.jpg"/>
-4. Complete the "Help us protect your account" wizard, which will verify your identity via phone number or email address.
+4. Complete the "Help us protect your account" wizard, which will verify your identity via phone number or email address.<br\>
 <img src="images/dev-center-verify.jpg"/>
 5. In the "Registration-Account Info" section, select your **Account country/region** from the dropdown menu.
 
