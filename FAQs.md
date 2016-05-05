@@ -1,5 +1,8 @@
 1) What are the different portal involved during marketplace publishing?
 
+
+||Virtual machine image |Developer service | Data service | Solution template |
+|----|----|----|----|----|
 * Dev Center: https://dev.windows.com/en-us/registration?accountProgram=Azure 
 * Publishing Portal: https://publish.windowsazure.com/
 * Azure Portal: https://portal.azure.com
