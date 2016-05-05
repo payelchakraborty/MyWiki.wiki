@@ -12,7 +12,7 @@ Power BI is an amazing business analytics service that enables anyone to visuali
 * Create your offer
 * Set up pricing for your offer
 * Enter the marketing content
-* Deploy your offer
+* [Deploy your offer](https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-push-to-production/)
 
 ## Post production guide
 * Get  Azure technical support
