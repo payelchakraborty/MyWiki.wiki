@@ -1,4 +1,4 @@
-# General prerequisites for creating an offer for the Azure Marketplace
+# General prerequisites for creating an offer
 Understand the general, business-process-centric prerequisites that are needed to move forward with the offer creation process.
 
 ## Acquire an Azure "pay-as-you-go" subscription
