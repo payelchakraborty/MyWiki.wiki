@@ -7,3 +7,5 @@ The first thing you would want to do as a publisher is to define what kind of so
 Types of solutions:
 
 <li>[PowerBI](https://github.com/payelchakraborty/MyRepoForWiki/wiki/PowerBI)</li>
+<li>Web Apps</li>
+<li>PowerApps</li>
