@@ -14,7 +14,7 @@
 3) How to add a member of my company as a co-admin in the Publishing portal?
 To add a user as a co-admin follow the below steps:
 * Log into the Publishing Portal with the credentials of the future co-admin. 
-* Accept the terms and conditions that pop up for the user.
+* Log out.
 * Log in to the Publishing portal with the admin account. 
 * Add the new co-admin 
 
