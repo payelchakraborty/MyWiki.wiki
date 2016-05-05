@@ -6,7 +6,5 @@ The first thing you would want to do as a publisher is to define what kind of so
 
 Types of solutions:
 
-Virtual machine image
-Developer service
-Data service
-Solution template
+<li>PowerBI</li>
+<li>Web apps</li>
