@@ -37,6 +37,16 @@ The payout report for each quarter records all transactions that occurred within
 * The financial summary panel shows balances, credits, and debits by category.
 * Ledger entries show individual transactions.
 
+## Definitions
+
+**Financial summary panel:**
+
+<img src="images/financialdefinitions.png"/>
+
+**Ledger entries:**
+
+<img src="images/ledgerdefinitions.png"/>
+
 ## Payout questions
 If you have a question related to your payouts, contact our support team.<br\>
 
