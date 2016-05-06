@@ -1,4 +1,4 @@
-# Deploy your offer to the Azure Marketplace
+# Deploy your offer to the Marketplace
 When you are satisfied with your offer (that is, you have tested customer scenarios, marketing content, etc.) and you are ready to launch, request **Push to production** on the **Publish** tab.  
 
 1.	These four steps on the walk through page should be completed and green.
