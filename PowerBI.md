@@ -8,4 +8,4 @@ Before proceeding with the offer setup ensure that you have met the <b>Non-techn
 * Create your offer
 * Set up pricing for your offer
 * Enter the marketing content
-* [Deploy your offer](https://azure.microsoft.com/en-us/documentation/articles/marketplace-publishing-push-to-production/)
+* [Deploy your offer](https://github.com/payelchakraborty/MyWiki/wiki/Deploy-the-offer-to-production)
